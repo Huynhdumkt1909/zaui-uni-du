@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "formbricks": {
+      "type": "http",
+      "url": "https://app.formbricks.com/api/mcp"
+    }
+  }
+}
